@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ 神祕運勢占卜 ✨</title>
+  <meta name="description" content="探索你的命運！透過神祕占卜揭曉你的運勢，涵蓋工作、學業、愛情、金錢等多面向分析。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== 星空背景 Canvas ===== -->
+  <canvas id="starfield"></canvas>
+
+  <div class="container">
+    <!-- ===== 首頁區塊 ===== -->
+    <section id="home-section">
+      <h1 class="title">✨ 神祕運勢占卜 ✨</h1>
+      <p class="subtitle">命運之輪正在為你轉動…<br>點擊下方水晶球，揭曉今日運勢！</p>
+
+      <div class="orb-wrapper" id="orb-wrapper">
+        <canvas id="orb-canvas" width="200" height="200"></canvas>
+        <p class="orb-hint">🔮 點我占卜</p>
+      </div>
+
+      <div class="loading-area hidden" id="loading-area">
+        <div class="spinner"></div>
+        <p class="loading-text">命運之輪轉動中…</p>
+      </div>
+    </section>
+
+    <!-- ===== 結果區塊 ===== -->
+    <section id="result-section" class="hidden">
+      <div class="result-card">
+        <div class="result-icon" id="result-icon"></div>
+        <h2 class="result-type" id="result-type"></h2>
+        <div class="result-stars" id="result-stars"></div>
+
+        <div class="result-details">
+          <div class="detail-item">
+            <span class="detail-label">💼 工作</span>
+            <p class="detail-text" id="detail-work"></p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">📚 學業</span>
+            <p class="detail-text" id="detail-study"></p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">❤️ 愛情</span>
+            <p class="detail-text" id="detail-love"></p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">💰 金錢</span>
+            <p class="detail-text" id="detail-money"></p>
+          </div>
+        </div>
+
+        <div class="result-quote" id="result-quote"></div>
+
+        <button class="btn btn-retry" id="btn-retry">🔮 再占卜一次</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>僅供娛樂參考，命運掌握在自己手中 🌟</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
